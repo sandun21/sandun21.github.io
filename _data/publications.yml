@@ -1,15 +1,15 @@
 main:
 
   - title: "PathKGen: Pathology Knowledge Assisted MLLM for Explainable Histopathology"
-    authors: Nadun Rajapaksha*, <strong>Sandun Herath*</strong>, Devnith Wijesinghe*, Isiri Withanawasam*, Hasindri Watawana, Ranga Rodrigo (*Equal contribution)
+    authors: Nadun Rajapaksha*, <strong>Sandun Herath*</strong>, Devnith Wijesinghe*, Isiri Amani Withanawasam*, Hasindri Watawana, Ranga Rodrigo (*Equal contribution)
     conference_short: WACV
     conference: IEEE/CVF Winter Conference on Applications of Computer Vision <strong>(WACV)</strong>, 2027.
-    # pdf: 
+    pdf: https://arxiv.org/pdf/2610.33691
     # code: 
     notes: Accepted
 
   - title: "A Dual Classifier-Regressor Architecture for Heart Sound Onset/Offset Detection"
     authors: Pamuditha Somarathne, <strong>Sandun Herath</strong>, Gaetano Gargiulo, Paul Breen, Neil Anderson, Yu Yao, Tongliang Liu, Anusha Withana
     conference_short: IEEE T-BME
-    conference: IEEE Transactions on Biomedical Engineering <strong>(T-BME)</strong>, 2026
+    conference: IEEE Transactions on Biomedical Engineering <strong>(T-BME)</strong>, 73(10):3513–3521, 2026
     pdf: https://ieeexplore.ieee.org/document/11355434
